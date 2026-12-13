@@ -1,0 +1,440 @@
+{
+  "anchors": [
+    {
+      "file": "include/xrpl/protocol/nft.h",
+      "label": "cipheredTaxon LCG",
+      "line": 104,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/nft.h#L104"
+    },
+    {
+      "file": "include/xrpl/protocol/nft.h",
+      "label": "getFlags offset",
+      "line": 63,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/nft.h#L63"
+    },
+    {
+      "file": "include/xrpl/protocol/nft.h",
+      "label": "getTransferFee offset",
+      "line": 71,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/nft.h#L71"
+    },
+    {
+      "file": "include/xrpl/protocol/nft.h",
+      "label": "getTaxon offset",
+      "line": 111,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/nft.h#L111"
+    },
+    {
+      "file": "include/xrpl/protocol/nft.h",
+      "label": "getSerial offset",
+      "line": 79,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/nft.h#L79"
+    },
+    {
+      "file": "include/xrpl/protocol/nft.h",
+      "label": "getIssuer offset",
+      "line": 122,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/nft.h#L122"
+    },
+    {
+      "file": "include/xrpl/protocol/Protocol.h",
+      "label": "maxTransferFee",
+      "line": 86,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/Protocol.h#L86"
+    },
+    {
+      "file": "include/xrpl/protocol/Protocol.h",
+      "label": "fee tenth-bp comment",
+      "line": 79,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/Protocol.h#L79"
+    },
+    {
+      "file": "include/xrpl/protocol/Protocol.h",
+      "label": "dirMaxTokensPerPage",
+      "line": 66,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/Protocol.h#L66"
+    },
+    {
+      "file": "include/xrpl/protocol/Protocol.h",
+      "label": "maxTokenOfferCancelCount",
+      "line": 72,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/Protocol.h#L72"
+    },
+    {
+      "file": "include/xrpl/protocol/Protocol.h",
+      "label": "maxDeletableTokenOfferEntries",
+      "line": 75,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/Protocol.h#L75"
+    },
+    {
+      "file": "include/xrpl/protocol/Protocol.h",
+      "label": "maxTokenURILength",
+      "line": 223,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/Protocol.h#L223"
+    },
+    {
+      "file": "include/xrpl/protocol/Rate.h",
+      "label": "transferFeeAsRate comment bp",
+      "line": 96,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/Rate.h#L96"
+    },
+    {
+      "file": "src/libxrpl/protocol/Rate2.cpp",
+      "label": "transferFeeAsRate impl",
+      "line": 47,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/libxrpl/protocol/Rate2.cpp#L47"
+    },
+    {
+      "file": "include/xrpl/protocol/Rate.h",
+      "label": "Rate billion",
+      "line": 35,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/Rate.h#L35"
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "tfBurnable",
+      "line": 139,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/TxFlags.h#L139"
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "tfTransferable",
+      "line": 142,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/TxFlags.h#L142"
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "tfMutable",
+      "line": 143,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/TxFlags.h#L143"
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "mint mask",
+      "line": 216,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/TxFlags.h#L216"
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "sell flag",
+      "line": 230,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/include/xrpl/protocol/TxFlags.h#L230"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenMint.cpp",
+      "label": "mint fee bound",
+      "line": 88,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenMint.cpp#L88"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenMint.cpp",
+      "label": "mint fee needs transferable",
+      "line": 93,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenMint.cpp#L93"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenMint.cpp",
+      "label": "mint URI bound",
+      "line": 103,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenMint.cpp#L103"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenMint.cpp",
+      "label": "createNFTokenID",
+      "line": 134,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenMint.cpp#L134"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenMint.cpp",
+      "label": "remint first seq",
+      "line": 270,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenMint.cpp#L270"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenMint.cpp",
+      "label": "mint offer gate",
+      "line": 52,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenMint.cpp#L52"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenBurn.cpp",
+      "label": "burn permission",
+      "line": 52,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenBurn.cpp#L52"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenBurn.cpp",
+      "label": "burn offer cap comment",
+      "line": 101,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenBurn.cpp#L101"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenCancelOffer.cpp",
+      "label": "cancel count bound",
+      "line": 41,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenCancelOffer.cpp#L41"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenCancelOffer.cpp",
+      "label": "cancel duplicates",
+      "line": 48,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenCancelOffer.cpp#L48"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp",
+      "label": "accept brokerfee preflight",
+      "line": 53,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp#L53"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp",
+      "label": "brokered sell<=buy",
+      "line": 115,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp#L115"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp",
+      "label": "broker fee bound",
+      "line": 155,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp#L155"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp",
+      "label": "brokered issuer after broker comment",
+      "line": 557,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp#L557"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp",
+      "label": "direct issuer cut",
+      "line": 491,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp#L491"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenModify.cpp",
+      "label": "modify extra gate",
+      "line": 31,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenModify.cpp#L31"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenModify.cpp",
+      "label": "modify mutable",
+      "line": 60,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenModify.cpp#L60"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenUtils.cpp",
+      "label": "offer preflight neg",
+      "line": 847,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenUtils.cpp#L847"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenUtils.cpp",
+      "label": "offer preflight onlyxrp",
+      "line": 853,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenUtils.cpp#L853"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenUtils.cpp",
+      "label": "offer owner sell rule",
+      "line": 871,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenUtils.cpp#L871"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenUtils.cpp",
+      "label": "offer reserve",
+      "line": 1037,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenUtils.cpp#L1037"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenUtils.cpp",
+      "label": "offer ownercount +1",
+      "line": 1091,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenUtils.cpp#L1091"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenUtils.cpp",
+      "label": "delete offer tf flag test",
+      "line": 699,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenUtils.cpp#L699"
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/NFTokenUtils.cpp",
+      "label": "merge pages bound",
+      "line": 343,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/app/tx/detail/NFTokenUtils.cpp#L343"
+    },
+    {
+      "file": "src/xrpld/rpc/detail/Handler.cpp",
+      "label": "account_nfts RPC",
+      "line": 93,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/rpc/detail/Handler.cpp#L93"
+    },
+    {
+      "file": "src/xrpld/rpc/detail/Handler.cpp",
+      "label": "nft_buy_offers RPC",
+      "line": 140,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/rpc/detail/Handler.cpp#L140"
+    },
+    {
+      "file": "src/xrpld/rpc/detail/Handler.cpp",
+      "label": "nft_sell_offers RPC",
+      "line": 141,
+      "permalink": "https://github.com/postfiatorg/postfiatd/blob/0085a1ff885d6a446369cf73a4430f75af22be55/src/xrpld/rpc/detail/Handler.cpp#L141"
+    }
+  ],
+  "constants": {
+    "dirMaxTokensPerPage": 32,
+    "maxDeletableTokenOfferEntries": 500,
+    "maxTokenOfferCancelCount": 500,
+    "maxTokenURILength": 256,
+    "maxTransferFee": 50000
+  },
+  "features": [
+    {
+      "kind": "FIX",
+      "name": "EnforceNFTokenTrustlineV2"
+    },
+    {
+      "kind": "FEATURE",
+      "name": "DynamicNFT"
+    },
+    {
+      "kind": "FIX",
+      "name": "NFTokenPageLinks"
+    },
+    {
+      "kind": "FIX",
+      "name": "EnforceNFTokenTrustline"
+    },
+    {
+      "kind": "FEATURE",
+      "name": "NFTokenMintOffer"
+    },
+    {
+      "kind": "FIX",
+      "name": "NFTokenReserve"
+    },
+    {
+      "kind": "FIX",
+      "name": "NFTokenRemint"
+    },
+    {
+      "kind": "FIX",
+      "name": "NonFungibleTokensV1_2"
+    },
+    {
+      "kind": "FIX",
+      "name": "RemoveNFTokenAutoTrustLine"
+    },
+    {
+      "kind": "FEATURE",
+      "name": "NonFungibleTokensV1_1"
+    },
+    {
+      "kind": "FIX",
+      "name": "NFTokenNegOffer"
+    },
+    {
+      "kind": "FIX",
+      "name": "NFTokenDirV1"
+    },
+    {
+      "kind": "FEATURE",
+      "name": "NonFungibleTokensV1"
+    }
+  ],
+  "flags": {
+    "tfBurnable": 1,
+    "tfMutable": 16,
+    "tfOnlyXRP": 2,
+    "tfSellNFToken": 1,
+    "tfTransferable": 8,
+    "tfTrustLine": 4
+  },
+  "input_files": [
+    "include/xrpl/protocol/nft.h",
+    "include/xrpl/protocol/Protocol.h",
+    "include/xrpl/protocol/Rate.h",
+    "src/libxrpl/protocol/Rate2.cpp",
+    "include/xrpl/protocol/TxFlags.h",
+    "include/xrpl/protocol/LedgerFormats.h",
+    "include/xrpl/protocol/detail/transactions.macro",
+    "include/xrpl/protocol/detail/ledger_entries.macro",
+    "include/xrpl/protocol/detail/features.macro",
+    "include/xrpl/protocol/TER.h",
+    "src/libxrpl/protocol/TER.cpp",
+    "src/xrpld/app/tx/detail/NFTokenMint.cpp",
+    "src/xrpld/app/tx/detail/NFTokenBurn.cpp",
+    "src/xrpld/app/tx/detail/NFTokenCreateOffer.cpp",
+    "src/xrpld/app/tx/detail/NFTokenCancelOffer.cpp",
+    "src/xrpld/app/tx/detail/NFTokenAcceptOffer.cpp",
+    "src/xrpld/app/tx/detail/NFTokenModify.cpp",
+    "src/xrpld/app/tx/detail/NFTokenUtils.cpp",
+    "src/xrpld/rpc/detail/Handler.cpp"
+  ],
+  "ledger_entries": [
+    {
+      "code": "0x0037",
+      "name": "NFTokenOffer",
+      "type": "ltNFTOKEN_OFFER"
+    },
+    {
+      "code": "0x0050",
+      "name": "NFTokenPage",
+      "type": "ltNFTOKEN_PAGE"
+    }
+  ],
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "result_codes": [
+    "tecCANT_ACCEPT_OWN_NFTOKEN_OFFER",
+    "tecNFTOKEN_BUY_SELL_MISMATCH",
+    "tecNFTOKEN_OFFER_TYPE_MISMATCH",
+    "tecNO_SUITABLE_NFTOKEN_PAGE",
+    "tefNFTOKEN_IS_NOT_TRANSFERABLE",
+    "temBAD_NFTOKEN_TRANSFER_FEE"
+  ],
+  "rpc": [
+    "account_nfts",
+    "nft_buy_offers",
+    "nft_sell_offers"
+  ],
+  "transactions": [
+    {
+      "code": 25,
+      "gate": "featureNonFungibleTokensV1",
+      "name": "NFTokenMint",
+      "type": "ttNFTOKEN_MINT"
+    },
+    {
+      "code": 26,
+      "gate": "featureNonFungibleTokensV1",
+      "name": "NFTokenBurn",
+      "type": "ttNFTOKEN_BURN"
+    },
+    {
+      "code": 27,
+      "gate": "featureNonFungibleTokensV1",
+      "name": "NFTokenCreateOffer",
+      "type": "ttNFTOKEN_CREATE_OFFER"
+    },
+    {
+      "code": 28,
+      "gate": "featureNonFungibleTokensV1",
+      "name": "NFTokenCancelOffer",
+      "type": "ttNFTOKEN_CANCEL_OFFER"
+    },
+    {
+      "code": 29,
+      "gate": "featureNonFungibleTokensV1",
+      "name": "NFTokenAcceptOffer",
+      "type": "ttNFTOKEN_ACCEPT_OFFER"
+    },
+    {
+      "code": 61,
+      "gate": "featureDynamicNFT",
+      "name": "NFTokenModify",
+      "type": "ttNFTOKEN_MODIFY"
+    }
+  ]
+}

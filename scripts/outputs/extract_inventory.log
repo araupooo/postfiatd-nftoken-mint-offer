@@ -1,0 +1,16 @@
+extract_inventory: pinned commit 0085a1ff885d6a446369cf73a4430f75af22be55
+extract_inventory: input files 19
+extract_inventory: constants 5 asserted
+extract_inventory: constant dirMaxTokensPerPage=32
+extract_inventory: constant maxDeletableTokenOfferEntries=500
+extract_inventory: constant maxTokenOfferCancelCount=500
+extract_inventory: constant maxTokenURILength=256
+extract_inventory: constant maxTransferFee=50000
+extract_inventory: NFToken transactions 6 codes [25, 26, 27, 28, 29, 61]
+extract_inventory: ledger entries 2 ['ltNFTOKEN_OFFER', 'ltNFTOKEN_PAGE']
+extract_inventory: feature rows 13
+extract_inventory: flags 6
+extract_inventory: result codes 6 ['tecCANT_ACCEPT_OWN_NFTOKEN_OFFER', 'tecNFTOKEN_BUY_SELL_MISMATCH', 'tecNFTOKEN_OFFER_TYPE_MISMATCH', 'tecNO_SUITABLE_NFTOKEN_PAGE', 'tefNFTOKEN_IS_NOT_TRANSFERABLE', 'temBAD_NFTOKEN_TRANSFER_FEE']
+extract_inventory: rpc ['account_nfts', 'nft_buy_offers', 'nft_sell_offers']
+extract_inventory: anchors 47 resolved
+extract_inventory: ALL CHECKS PASSED

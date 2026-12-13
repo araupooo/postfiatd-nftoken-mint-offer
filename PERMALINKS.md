@@ -2,9 +2,9 @@
 
 Pinned source: https://github.com/postfiatorg/postfiatd/tree/0085a1ff885d6a446369cf73a4430f75af22be55
 
-- Pack HEAD commit: `__PACK_HEAD__`
-- CI run URL: `__CI_RUN_URL__`
-- Pages URL: `__PAGES_URL__`
+- Pack HEAD commit: `681180d60b1f14b1535bfad4c0fe452a08f8b091`
+- CI run URL: `https://github.com/araupooo/postfiatd-nftoken-mint-offer/actions/runs/49044234830`
+- Pages URL: `https://araupooo.github.io/postfiatd-nftoken-mint-offer/`
 - Repository: https://github.com/araupooo/postfiatd-nftoken-mint-offer
 
 ## Claim sources
